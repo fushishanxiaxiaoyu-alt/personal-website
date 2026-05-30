@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>岳喜标 · 设计作品集</title>
+  <!-- 引入样式文件 -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== 顶部导航 ========== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">岳喜标</a>
+
+      <!-- 手机端菜单按钮 -->
+      <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav">
+        <a href="#about">关于我</a>
+        <a href="#works">精选项目</a>
+        <a href="#education">学习经历</a>
+        <a href="#experience">实习经历</a>
+        <a href="#contact">联系方式</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== 首页 / 封面 ========== -->
+    <section id="home" class="hero section">
+      <div class="container hero-inner">
+        <p class="hero-label">包装设计 · 品牌视觉 · 平面设计</p>
+        <h1 class="hero-title">你好，我是岳喜标</h1>
+        <p class="hero-desc">
+          设计专业学生，关注包装结构、品牌识别与视觉叙事。这里是我的学习、创作与项目记录。
+        </p>
+        <a href="#works" class="btn-primary">查看作品</a>
+      </div>
+    </section>
+
+    <!-- ========== 关于我 ========== -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">关于我</h2>
+        <div class="about-grid">
+          <!-- 头像占位：之后可替换为 assets/images/profile/ 里的真实照片 -->
+          <div class="about-photo">
+            <img src="assets/images/profile/avatar-placeholder.svg" alt="岳喜标个人照片">
+          </div>
+          <div class="about-text">
+            <p>
+              我是一名设计专业学生，主要关注包装设计、平面设计和品牌视觉方向。
+            </p>
+            <p>
+              相比单纯追求画面效果，我更希望作品能够结合产品定位、包装结构、视觉识别和展示场景，让设计既好看，也能更清楚地传达产品信息。
+            </p>
+            <ul class="skill-tags">
+              <li>包装设计</li>
+              <li>平面设计</li>
+              <li>品牌视觉</li>
+              <li>毕业设计作品展示</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 精选项目（横向滚轴） ========== -->
+    <section id="works" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">精选项目</h2>
+        <p class="section-intro">像作品展廊一样左右滑动浏览，点击封面进入详情页查看完整系列。</p>
+      </div>
+
+      <!-- 滚轴外层：包含左右箭头与滚动区域 -->
+      <div class="works-carousel-wrap">
+        <button type="button" class="carousel-btn carousel-btn-prev" aria-label="向左滚动">←</button>
+
+        <div class="works-carousel" id="works-carousel">
+          <a href="projects/project-01.html" class="works-carousel-item">
+            <div class="works-carousel-image">
+              <img src="assets/images/works/work-01.jpg" alt="奶贝牧场包装设计">
+            </div>
+            <div class="works-carousel-info">
+              <span class="work-category">包装设计 / 食品包装</span>
+              <h3 class="work-title">奶贝牧场包装设计</h3>
+              <p class="work-desc">围绕奶糖产品进行包装视觉、结构和展示延展设计。</p>
+            </div>
+          </a>
+
+          <a href="projects/project-02.html" class="works-carousel-item">
+            <div class="works-carousel-image">
+              <img src="assets/images/works/work-02.jpg" alt="底味怪杰火锅底料包装">
+            </div>
+            <div class="works-carousel-info">
+              <span class="work-category">包装设计 / 品牌视觉</span>
+              <h3 class="work-title">底味怪杰火锅底料包装</h3>
+              <p class="work-desc">以火锅底料为主题进行系列包装与品牌视觉设计。</p>
+            </div>
+          </a>
+
+          <a href="projects/project-03.html" class="works-carousel-item">
+            <div class="works-carousel-image">
+              <img src="assets/images/works/work-05.jpg" alt="包装结构与刀版设计">
+            </div>
+            <div class="works-carousel-info">
+              <span class="work-category">包装结构 / 刀版图</span>
+              <h3 class="work-title">包装结构与刀版设计</h3>
+              <p class="work-desc">整理包装展开图、刀版线、出血和成型逻辑的学习过程。</p>
+            </div>
+          </a>
+
+          <a href="projects/project-04.html" class="works-carousel-item">
+            <div class="works-carousel-image">
+              <img src="assets/images/works/work-03.jpg" alt="产品宣传视觉设计">
+            </div>
+            <div class="works-carousel-info">
+              <span class="work-category">平面设计 / 宣传图</span>
+              <h3 class="work-title">产品宣传视觉设计</h3>
+              <p class="work-desc">围绕产品包装进行宣传图和展示画面的延展设计。</p>
+            </div>
+          </a>
+
+          <a href="projects/project-05.html" class="works-carousel-item">
+            <div class="works-carousel-image">
+              <img src="assets/images/works/work-04.jpg" alt="品牌辅助图形与视觉系统">
+            </div>
+            <div class="works-carousel-info">
+              <span class="work-category">品牌视觉 / 图形系统</span>
+              <h3 class="work-title">品牌辅助图形与视觉系统</h3>
+              <p class="work-desc">从品牌元素中提取辅助图形，用于包装和宣传延展。</p>
+            </div>
+          </a>
+
+          <a href="projects/project-06.html" class="works-carousel-item">
+            <div class="works-carousel-image">
+              <img src="assets/images/works/work-06.jpg" alt="移动端应用样机设计">
+            </div>
+            <div class="works-carousel-info">
+              <span class="work-category">UI 设计 / 应用样机</span>
+              <h3 class="work-title">移动端应用样机设计</h3>
+              <p class="work-desc">围绕「没理想编辑部」概念进行移动端界面视觉设计。</p>
+            </div>
+          </a>
+        </div>
+
+        <button type="button" class="carousel-btn carousel-btn-next" aria-label="向右滚动">→</button>
+      </div>
+    </section>
+
+    <!-- ========== 学习经历 ========== -->
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="section-title">学习经历</h2>
+        <p class="section-intro">在校期间的课程学习与设计训练。</p>
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <p class="timeline-date">设计专业学习</p>
+            <h3 class="timeline-title">包装设计 / 平面设计 / 品牌视觉</h3>
+            <p class="timeline-desc">
+              在校期间学习了包装设计、平面构成、色彩构成、字体设计、品牌设计、计算机辅助设计等课程。通过课程训练，我逐渐理解了从资料收集、草图构思、版式设计、结构分析到最终展示输出的完整流程。
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 实习经历 ========== -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">实习经历</h2>
+        <p class="section-intro">在实际项目中积累的设计实践经验。</p>
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <p class="timeline-date">实习实践</p>
+            <h3 class="timeline-title">平面设计 · 包装设计辅助</h3>
+            <p class="timeline-desc">
+              实习过程中主要参与平面设计、包装设计辅助、版式调整、素材整理和文件输出等工作。通过实际项目，我熟悉了设计工作中需求沟通、方案修改、细节检查和成品交付的重要性。
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 联系方式 ========== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">联系方式</h2>
+        <p class="section-intro">欢迎交流合作，可通过以下方式联系我。</p>
+        <ul class="contact-list">
+          <li>
+            <span class="contact-label">邮箱</span>
+            <a href="mailto:2135096399@qq.com">2135096399@qq.com</a>
+          </li>
+          <li>
+            <span class="contact-label">小红书</span>
+            <span>2067705621</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== 页脚 ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 岳喜标 · 设计作品集</p>
+      <a href="#home" class="back-to-top">返回顶部</a>
+    </div>
+  </footer>
+
+  <!-- 引入 JavaScript 文件（放在 body 末尾，页面加载更快） -->
+  <script src="js/main.js"></script>
+</body>
+</html>

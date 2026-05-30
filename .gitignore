@@ -1,0 +1,20 @@
+# ========== 操作系统生成的文件 ==========
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# ========== 编辑器 / IDE 缓存 ==========
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ========== 系统与临时文件 ==========
+*.log
+*.tmp
+*.temp
+
+# ========== Windows 压缩包缓存 ==========
+$RECYCLE.BIN/
